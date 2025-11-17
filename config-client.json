@@ -1,0 +1,20 @@
+{
+  "client": {
+    "server_ip": "0.0.0.0",
+    "server_port": 2560,
+    "player_name": "Bobss"
+  },
+"plugins": {
+    "audio": "audio_sfml.dylib",
+    "network": "network_asio_client.dylib",
+    "renderer": "renderer_sfml.dylib",
+    "game_solo": "game_flappybird_client_solo.dylib",
+    "game_multi": "game_rtype_client_multi.dylib"
+  },
+  "window": {
+    "fullscreen": false,
+    "width": 1920,
+    "height": 1080,
+    "frame_limit": 10000
+  }
+}

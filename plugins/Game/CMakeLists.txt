@@ -1,0 +1,2 @@
+add_subdirectory(FlappyBird)
+add_subdirectory(RType)
