@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/Naingui74/R-TYPE/discussions
+    about: Posez des questions et discutez avec la communauté
+  - name: 📖 Documentation
+    url: https://github.com/Naingui74/R-TYPE#documentation
+    about: Consultez la documentation du projet
+

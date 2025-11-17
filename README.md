@@ -1,8 +1,9 @@
 # R-Type
-[![CI - GitLeaks](https://github.com/bobis33/R-Type/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/bobis33/R-Type/actions/workflows/gitleaks.yml)
-[![CI - R-Type](https://github.com/bobis33/R-Type/actions/workflows/ci.yml/badge.svg)](https://github.com/bobis33/R-Type/actions/workflows/ci.yml)
-[![CD - Doxygen documentation](https://github.com/bobis33/R-Type/actions/workflows/deploy-doxygen.yml/badge.svg)](https://github.com/bobis33/R-Type/actions/workflows/deploy-doxygen.yml)
-[![CD - Mirror](https://github.com/bobis33/R-Type/actions/workflows/mirror.yml/badge.svg)](https://github.com/bobis33/R-Type/actions/workflows/mirror.yml)
+
+[![CI - GitLeaks](https://github.com/Naingui74/R-TYPE/actions/workflows/gitleaks.yml/badge.svg)](https://github.com/Naingui74/R-TYPE/actions/workflows/gitleaks.yml)
+[![CI - R-Type](https://github.com/Naingui74/R-TYPE/actions/workflows/ci.yml/badge.svg)](https://github.com/Naingui74/R-TYPE/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![C++23](https://img.shields.io/badge/C++-23-blue.svg)](https://en.cppreference.com/w/cpp/23)
 
 This project reimagines **R-Type** using a **modular game engine** entirely written in **C++23**.  
 It features:
@@ -53,7 +54,7 @@ Make sure you have the following dependencies installed on your system:
 > [!IMPORTANT]
 > When cloning the project, you should also initialize the submodules:
 > ```bash
-> git clone --recurse-submodules git@github.com:bobis33/R-Type.git
+> git clone --recurse-submodules git@github.com:Naingui74/R-TYPE.git
 > ```
 > If you already cloned the project, you can initialize the submodules with:
 > ```bash
@@ -81,21 +82,35 @@ cmake-build-release\bin\r-type_server.exe ## server
 ```
 
 ## Documentation
-API documentation is generated using Doxygen and deployed on [GitHub Pages](https://bobis33.github.io/R-Type/).
-You can find the same documentation as PDF [here](https://github.com/bobis33/R-Type/blob/main/documentation/R-Type.pdf).
+API documentation is generated using Doxygen. You can find the documentation as PDF [here](documentation/R-Type.pdf).
+
 More specific documentation for each part of the project can be found in their respective directories:
-  - [Client documentation](https://github.com/bobis33/R-Type/blob/main/client/README.md)
-  - [Server documentation](https://github.com/bobis33/R-Type/blob/main/server/README.md)
-  - [Network protocol specification](https://github.com/bobis33/R-Type/blob/main/documentation/network_protocol_specification.md)
-  - [Plugins documentation](https://github.com/bobis33/R-Type/blob/main/plugins/README.md)
-  - [Modules documentation](https://github.com/bobis33/R-Type/blob/main/modules/README.md)
-  - [Comparative study](https://github.com/bobis33/R-Type/blob/main/documentation/comparative_study.md)
+  - [Client documentation](client/README.md)
+  - [Server documentation](server/README.md)
+  - [Network protocol specification](documentation/network_protocol_specification.md)
+  - [Plugins documentation](plugins/README.md)
+  - [Modules documentation](modules/README.md)
+  - [Comparative study](documentation/comparative_study.md)
 
 ## External Libraries
-All dependencies are included as submodules in the [third-party](https://github.com/bobis33/R-Type/tree/main/third-party) directory.
+All dependencies are included as submodules in the [third-party](third-party) directory.
 
 ## Contributing
-➡️ Want to contribute? See [CONTRIBUTING.md](https://github.com/bobis33/R-Type/blob/main/CONTRIBUTING.md).
+➡️ Want to contribute? See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+We welcome contributions! Please read our [Code of Conduct](CODE_OF_CONDUCT.md) first.
+
+## Security
+If you discover a security vulnerability, please refer to our [Security Policy](SECURITY.md).
+
+## Changelog
+See [CHANGELOG.md](CHANGELOG.md) for a list of changes and version history.
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/bobis33/R-Type/blob/main/LICENSE.md) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE.md) file for details.
+
+## Authors
+- Masina Elliot
+- Piquet Moana
+- Comet Arthur
+- Groux Aaron
